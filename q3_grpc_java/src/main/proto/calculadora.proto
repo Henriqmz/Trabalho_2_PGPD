@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "br.edu.pgpd.grpc.generated";
+option java_outer_classname = "CalculadoraProto";
+
+package calculadora;
+
+service CalculadoraService {
+  rpc SomarQuadrados (IntervaloRequest) returns (SomaResponse);
+
+  rpc ContarPrimos (IntervaloRequest) returns (PrimosResponse);
+}
+
+message IntervaloRequest {
+  int64 inicio = 1;
+  int64 fim = 2;
+}
+
+message SomaResponse {
+  string soma_parcial = 1;
+  double tempo_ms = 2;
+}
+
+message PrimosResponse {
+  int64 quantidade_primos = 1;
+  double tempo_ms = 2;
+}

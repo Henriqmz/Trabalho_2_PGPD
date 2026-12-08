@@ -1,0 +1,169 @@
+{
+  "questao": "Q1 - Soma dos Quadrados",
+  "n": 60000000,
+  "tamanho_bloco": 1000000,
+  "repeticoes": 2,
+  "sistema": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "cpu_logicos": 12,
+    "python": "3.9.13"
+  },
+  "medicoes": [
+    {
+      "modo": "concorrente",
+      "num_clientes": 1,
+      "tempos_s": [
+        3.7013,
+        3.8699
+      ],
+      "media_s": 3.7856,
+      "desvio_s": 0.1192,
+      "soma": "72000001800000010000000",
+      "speedup": 1.0,
+      "eficiencia_pct": 100.0
+    },
+    {
+      "modo": "concorrente",
+      "num_clientes": 2,
+      "tempos_s": [
+        3.8761,
+        3.8582
+      ],
+      "media_s": 3.8672,
+      "desvio_s": 0.0126,
+      "soma": "72000001800000010000000",
+      "speedup": 0.98,
+      "eficiencia_pct": 48.9
+    },
+    {
+      "modo": "concorrente",
+      "num_clientes": 4,
+      "tempos_s": [
+        4.0026,
+        3.9403
+      ],
+      "media_s": 3.9715,
+      "desvio_s": 0.0441,
+      "soma": "72000001800000010000000",
+      "speedup": 0.95,
+      "eficiencia_pct": 23.8
+    },
+    {
+      "modo": "concorrente",
+      "num_clientes": 6,
+      "tempos_s": [
+        3.7962,
+        3.8992
+      ],
+      "media_s": 3.8477,
+      "desvio_s": 0.0728,
+      "soma": "72000001800000010000000",
+      "speedup": 0.98,
+      "eficiencia_pct": 16.4
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 1,
+      "tempos_s": [
+        3.8096,
+        3.791
+      ],
+      "media_s": 3.8003,
+      "desvio_s": 0.0132,
+      "soma": "72000001800000010000000",
+      "speedup": 1.0,
+      "eficiencia_pct": 99.6
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 2,
+      "tempos_s": [
+        2.2467,
+        2.6959
+      ],
+      "media_s": 2.4713,
+      "desvio_s": 0.3176,
+      "soma": "72000001800000010000000",
+      "speedup": 1.53,
+      "eficiencia_pct": 76.6
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 4,
+      "tempos_s": [
+        1.507,
+        1.2768
+      ],
+      "media_s": 1.3919,
+      "desvio_s": 0.1628,
+      "soma": "72000001800000010000000",
+      "speedup": 2.72,
+      "eficiencia_pct": 68.0
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 6,
+      "tempos_s": [
+        1.1439,
+        1.1594
+      ],
+      "media_s": 1.1517,
+      "desvio_s": 0.011,
+      "soma": "72000001800000010000000",
+      "speedup": 3.29,
+      "eficiencia_pct": 54.8
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 1,
+      "tempos_s": [
+        4.286,
+        4.0768
+      ],
+      "media_s": 4.1814,
+      "desvio_s": 0.1479,
+      "soma": "72000001800000010000000",
+      "speedup": 0.91,
+      "eficiencia_pct": 90.5
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 2,
+      "tempos_s": [
+        2.2372,
+        2.2173
+      ],
+      "media_s": 2.2273,
+      "desvio_s": 0.0141,
+      "soma": "72000001800000010000000",
+      "speedup": 1.7,
+      "eficiencia_pct": 85.0
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 4,
+      "tempos_s": [
+        1.2681,
+        1.2863
+      ],
+      "media_s": 1.2772,
+      "desvio_s": 0.0128,
+      "soma": "72000001800000010000000",
+      "speedup": 2.96,
+      "eficiencia_pct": 74.1
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 6,
+      "tempos_s": [
+        1.1794,
+        1.1841
+      ],
+      "media_s": 1.1817,
+      "desvio_s": 0.0033,
+      "soma": "72000001800000010000000",
+      "speedup": 3.2,
+      "eficiencia_pct": 53.4
+    }
+  ]
+}

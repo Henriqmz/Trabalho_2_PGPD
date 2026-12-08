@@ -1,0 +1,169 @@
+{
+  "questao": "Q2 - Contagem de Primos",
+  "n": 1500000,
+  "tamanho_bloco": 25000,
+  "repeticoes": 2,
+  "sistema": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "cpu_logicos": 12,
+    "python": "3.9.13"
+  },
+  "medicoes": [
+    {
+      "modo": "concorrente",
+      "num_clientes": 1,
+      "tempos_s": [
+        2.155,
+        2.1173
+      ],
+      "media_s": 2.1361,
+      "desvio_s": 0.0267,
+      "total_primos": 114155,
+      "speedup": 1.0,
+      "eficiencia_pct": 100.0
+    },
+    {
+      "modo": "concorrente",
+      "num_clientes": 2,
+      "tempos_s": [
+        2.3773,
+        2.2974
+      ],
+      "media_s": 2.3373,
+      "desvio_s": 0.0565,
+      "total_primos": 114155,
+      "speedup": 0.91,
+      "eficiencia_pct": 45.7
+    },
+    {
+      "modo": "concorrente",
+      "num_clientes": 4,
+      "tempos_s": [
+        2.1955,
+        2.2482
+      ],
+      "media_s": 2.2218,
+      "desvio_s": 0.0372,
+      "total_primos": 114155,
+      "speedup": 0.96,
+      "eficiencia_pct": 24.0
+    },
+    {
+      "modo": "concorrente",
+      "num_clientes": 6,
+      "tempos_s": [
+        2.2693,
+        2.2307
+      ],
+      "media_s": 2.25,
+      "desvio_s": 0.0273,
+      "total_primos": 114155,
+      "speedup": 0.95,
+      "eficiencia_pct": 15.8
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 1,
+      "tempos_s": [
+        2.2003,
+        2.1754
+      ],
+      "media_s": 2.1878,
+      "desvio_s": 0.0176,
+      "total_primos": 114155,
+      "speedup": 0.98,
+      "eficiencia_pct": 97.6
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 2,
+      "tempos_s": [
+        1.2384,
+        1.3889
+      ],
+      "media_s": 1.3136,
+      "desvio_s": 0.1064,
+      "total_primos": 114155,
+      "speedup": 1.63,
+      "eficiencia_pct": 81.3
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 4,
+      "tempos_s": [
+        0.8305,
+        0.8454
+      ],
+      "media_s": 0.838,
+      "desvio_s": 0.0105,
+      "total_primos": 114155,
+      "speedup": 2.55,
+      "eficiencia_pct": 63.7
+    },
+    {
+      "modo": "paralela_sem_afinidade",
+      "num_clientes": 6,
+      "tempos_s": [
+        0.7084,
+        0.7795
+      ],
+      "media_s": 0.744,
+      "desvio_s": 0.0502,
+      "total_primos": 114155,
+      "speedup": 2.87,
+      "eficiencia_pct": 47.9
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 1,
+      "tempos_s": [
+        2.1839,
+        2.4324
+      ],
+      "media_s": 2.3081,
+      "desvio_s": 0.1757,
+      "total_primos": 114155,
+      "speedup": 0.93,
+      "eficiencia_pct": 92.5
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 2,
+      "tempos_s": [
+        1.2047,
+        1.2015
+      ],
+      "media_s": 1.2031,
+      "desvio_s": 0.0022,
+      "total_primos": 114155,
+      "speedup": 1.78,
+      "eficiencia_pct": 88.8
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 4,
+      "tempos_s": [
+        0.8733,
+        0.8724
+      ],
+      "media_s": 0.8728,
+      "desvio_s": 0.0006,
+      "total_primos": 114155,
+      "speedup": 2.45,
+      "eficiencia_pct": 61.2
+    },
+    {
+      "modo": "paralela_com_afinidade",
+      "num_clientes": 6,
+      "tempos_s": [
+        0.7662,
+        0.7692
+      ],
+      "media_s": 0.7677,
+      "desvio_s": 0.0021,
+      "total_primos": 114155,
+      "speedup": 2.78,
+      "eficiencia_pct": 46.4
+    }
+  ]
+}
